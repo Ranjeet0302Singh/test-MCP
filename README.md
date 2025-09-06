@@ -130,6 +130,3 @@ I am continuously learning and improving to provide more comprehensive assistanc
 *   `search_issues(query, order, owner, page, perPage, repo, sort)`: Search for issues in GitHub repositories.
 *   `search_pull_requests(query, order, owner, page, perPage, repo, sort)`: Search for pull requests in GitHub repositories.
 *   `search_repositories(query, page, perPage)`: Find GitHub repositories.
-
-### Internal Tool
-*   `Think(input)`: Use this tool to think about something. It will not obtain new information or change the database, but just append the thought to the log. Use it when complex reasoning or some cache memory is needed.
