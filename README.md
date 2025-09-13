@@ -129,4 +129,3 @@ I am continuously learning and improving to provide more comprehensive assistanc
 *   `search_code(query, order, page, perPage, sort)`: Fast and precise code search across all GitHub repositories.
 *   `search_issues(query, order, owner, page, perPage, repo, sort)`: Search for issues in GitHub repositories.
 *   `search_pull_requests(query, order, owner, page, perPage, repo, sort)`: Search for pull requests in GitHub repositories.
-*   `search_repositories(query, page, perPage)`: Find GitHub repositories.
